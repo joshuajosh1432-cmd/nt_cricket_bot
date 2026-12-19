@@ -33,7 +33,7 @@ from telegram.ext import (
     ContextTypes
 )
 
-BOT_TOKEN = os.getenv("9262335212:AAFTtQOQERgUJqK9vS18XVtdAvzLRwBIYvQ", "").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
 DB_PATH = os.getenv("DB_PATH", "nt_cricket.db")
 logging.basicConfig(
     format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
